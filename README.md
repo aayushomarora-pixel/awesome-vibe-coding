@@ -23,6 +23,7 @@ Vibe coding = leading AI agents to write, test, and refine code while you own th
 | [Zed](https://zed.dev) | Fast collaborative editor with AI assist built in |
 | [Aider](https://aider.chat) | Open-source AI pair programmer in your terminal |
 | [OpenAI Codex](https://openai.com/codex) | Cloud coding agent from OpenAI |
+| [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) | MIT-licensed keyless Docs MCP + Ed25519 prepaid Spend MCP for virtual Visa/MC cards, 150+ eSIMs & ~20k gift cards (zero crypto withdrawals) |
 
 ## 🚀 App Builders (prompt → product)
 
