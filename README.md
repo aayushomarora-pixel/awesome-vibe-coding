@@ -23,6 +23,7 @@ Vibe coding = leading AI agents to write, test, and refine code while you own th
 | [Zed](https://zed.dev) | Fast collaborative editor with AI assist built in |
 | [Aider](https://aider.chat) | Open-source AI pair programmer in your terminal |
 | [OpenAI Codex](https://openai.com/codex) | Cloud coding agent from OpenAI |
+| [ProPR](https://github.com/integry/propr) | Run coding agents in parallel in separate Docker containers and Git worktrees, from labeled GitHub issues to reviewable PRs |
 
 ## 🚀 App Builders (prompt → product)
 
