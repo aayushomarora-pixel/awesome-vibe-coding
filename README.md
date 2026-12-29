@@ -54,6 +54,7 @@ Vibe coding = leading AI agents to write, test, and refine code while you own th
 
 - [Claude Code best practices](https://www.anthropic.com/engineering/claude-code-best-practices) — Anthropic's own guide to agentic coding
 - [Cursor docs](https://docs.cursor.com) — rules, agents, and context patterns
+- [DSH Explore](https://dshapp.ai/templates) — Try an interaction in the browser, then change one constraint in its coding prompt to see what the agent builds.
 - [Karpathy on vibe coding](https://x.com/karpathy/status/1886192184808173568) — the tweet that named it
 
 ## 🤝 Contributing
